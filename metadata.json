@@ -1,0 +1,6 @@
+{
+  "name": "Pro Finance",
+  "description": "Gestão financeira simples e organizada para projetos pessoais, empresariais e organizacionais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
